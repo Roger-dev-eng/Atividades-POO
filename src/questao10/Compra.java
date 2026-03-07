@@ -1,0 +1,9 @@
+package questao10;
+
+public class Compra {
+    double valor;
+
+    public Compra(double valor) {
+        this.valor = valor;
+    }
+}
